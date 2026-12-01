@@ -8,7 +8,7 @@ int main() {
     seq = seq + 1;
     cout << "+1  =" << static_cast<int>(seq) << '\n';
     seq = seq + 1;
-    cout << "+1  =" << static_cast<int>(seq) << '\n';
+   // cout << "+1  =" << static_cast<int>(seq) << '\n';
 
     uint8_t p = 5, q = 10;
     cout << "p-q = " << p-q << '\n';
